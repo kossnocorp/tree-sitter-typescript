@@ -177,7 +177,7 @@ dependencies = [
 [[package]]
 name = "tree-sitter"
 version = "0.27.0"
-source = "git+https://github.com/kossnocorp/tree-sitter?branch=wasm-all#fdebe5619f6a64b1edd518864eae706b69e09fd3"
+source = "git+https://github.com/kossnocorp/tree-sitter?branch=wasm-malloc#0961d21b1a492f844abe36a7545152fdbb82dd7a"
 dependencies = [
  "cc",
  "regex",
@@ -190,7 +190,7 @@ dependencies = [
 [[package]]
 name = "tree-sitter-language"
 version = "0.1.7"
-source = "git+https://github.com/kossnocorp/tree-sitter?branch=wasm-all#fdebe5619f6a64b1edd518864eae706b69e09fd3"
+source = "git+https://github.com/kossnocorp/tree-sitter?branch=wasm-malloc#0961d21b1a492f844abe36a7545152fdbb82dd7a"
 
 [[package]]
 name = "tree-sitter-typescript"

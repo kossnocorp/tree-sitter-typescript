@@ -27,6 +27,8 @@ include = [
   "./tree-sitter.json",
 ]
 
+[workspace]
+
 [lib]
 path = "bindings/rust/lib.rs"
 
